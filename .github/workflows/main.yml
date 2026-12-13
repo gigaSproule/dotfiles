@@ -85,7 +85,6 @@ jobs:
   build-linux:
     runs-on: "ubuntu-latest"
     timeout-minutes: 30
-    if: github.event_name != 'pull_request' && !failure()
     needs:
       - test-linux
     steps:
@@ -108,7 +107,6 @@ jobs:
   build-windows:
     runs-on: "windows-latest"
     timeout-minutes: 30
-    if: github.event_name != 'pull_request' && !failure()
     needs:
       - test-windows
     steps:
@@ -131,7 +129,6 @@ jobs:
   build-macos:
     runs-on: "macos-latest"
     timeout-minutes: 30
-    if: github.event_name != 'pull_request' && !failure()
     needs:
       - test-macos
     steps:
